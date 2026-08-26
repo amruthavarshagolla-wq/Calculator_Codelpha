@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeAlpha Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>CodeAlpha Calculator</h1>
+                <p>Smart Scientific Calculator</p>
+            </div>
+
+            <div class="angle-control">
+                <button id="angleButton" class="angle-button">DEG</button>
+            </div>
+        </header>
+
+
+        <!-- Main calculator area -->
+        <section class="calculator-layout">
+
+            <!-- History -->
+            <aside class="history-panel">
+
+                <div class="history-header">
+                    <h2>History</h2>
+                    <button id="clearHistory">Clear</button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <p class="empty-history">
+                        No calculations yet
+                    </p>
+                </div>
+
+            </aside>
+
+
+            <!-- Calculator -->
+            <section class="calculator">
+
+                <!-- Display -->
+                <div class="display">
+
+                    <div id="expression" class="expression">
+                        0
+                    </div>
+
+                    <div id="result" class="result">
+                        0
+                    </div>
+
+                </div>
+
+
+                <!-- Mode buttons -->
+                <div class="mode-buttons">
+
+                    <button id="basicMode" class="mode-button active">
+                        Basic
+                    </button>
+
+                    <button id="scientificMode" class="mode-button">
+                        Scientific
+                    </button>
+
+                </div>
+
+
+                <!-- Scientific buttons -->
+                <div id="scientificButtons" class="scientific-buttons hidden">
+
+                    <button data-value="sin(">sin</button>
+                    <button data-value="cos(">cos</button>
+                    <button data-value="tan(">tan</button>
+
+                    <button data-value="sqrt(">√</button>
+                    <button data-value="log(">log</button>
+                    <button data-value="ln(">ln</button>
+
+                    <button data-value="10^">10ˣ</button>
+                    <button data-value="e^">eˣ</button>
+                    <button data-value="^">xʸ</button>
+
+                    <button data-value="pi">π</button>
+                    <button data-value="e">e</button>
+                    <button data-value="abs(">abs</button>
+
+                    <button data-value="!">!</button>
+                    <button data-value="1/">1/x</button>
+                    <button data-value="mod">mod</button>
+
+                </div>
+
+
+                <!-- Main buttons -->
+                <div class="buttons">
+
+                    <button class="function" data-action="clear">
+                        C
+                    </button>
+
+                    <button class="function" data-action="delete">
+                        ⌫
+                    </button>
+
+                    <button class="function" data-value="%">
+                        %
+                    </button>
+
+                    <button class="operator" data-value="/">
+                        ÷
+                    </button>
+
+
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+
+                    <button class="operator" data-value="*">
+                        ×
+                    </button>
+
+
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+
+                    <button class="operator" data-value="-">
+                        −
+                    </button>
+
+
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+
+                    <button class="operator" data-value="+">
+                        +
+                    </button>
+
+
+                    <button class="zero" data-value="0">
+                        0
+                    </button>
+
+                    <button data-value=".">
+                        .
+                    </button>
+
+                    <button class="equals" data-action="calculate">
+                        =
+                    </button>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
